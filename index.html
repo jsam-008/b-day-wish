@@ -1,0 +1,146 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>A Little Birthday Universe</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<canvas id="rain"></canvas>
+<div class="veil"></div>
+
+<main>
+
+  <!-- INTRO -->
+  <section class="intro" id="intro">
+
+    <div class="eyebrow">A tiny universe, made with care</div>
+
+    <h1>Some people make<br><em>the world softer.</em></h1>
+
+    <p>And today, this little universe is celebrating one of them.</p>
+
+    <button id="begin">
+      Open your little surprise <span>✦</span>
+    </button>
+
+    <!-- Birthday Music -->
+    <audio id="backgroundMusic" loop preload="auto">
+      <source src="assets/Karakudi-Ilavarasi-En-Nenja-MassTamilan.com.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="hint">
+      turn on your sound if you add a song you love ♡
+    </div>
+
+  </section>
+
+
+  <!-- BIRTHDAY REVEAL -->
+  <section class="reveal" id="reveal" aria-hidden="true">
+
+    <div class="code-label">rendering a beautiful human…</div>
+
+    <div class="portrait-wrap">
+      <div class="scan"></div>
+      <img src="assets/her-code-portrait.png" alt="A portrait drawn with glowing code characters">
+    </div>
+
+    <div class="message">
+
+      <div class="tiny">
+        01001000 01000001 01010000 01010000 01011001
+      </div>
+
+      <h2>
+        Happy Birthday<br>
+        <span>My Dear</span><b> MUTHU ♡</b>
+      </h2>
+
+      <p>
+        happy with all you loved<br>
+        and may life keep giving you reasons to smile.<br>
+        i will stand for you and support you always.
+      </p>
+
+      <div class="signature">
+        — a little wish, just for you ✦
+      </div>
+
+    </div>
+
+
+    <!-- PHOTO MEMORIES SECTION -->
+    <section class="memories">
+
+      <div class="memory-heading">
+        <div class="eyebrow">A collection of beautiful moments</div>
+        <h2>Little <em>Memories ♡</em></h2>
+        <p>Every picture holds a little piece of happiness.</p>
+      </div>
+
+      <div class="photo-gallery">
+
+        <div class="photo-track">
+
+          <!-- Your uploaded photos -->
+          <img src="C:\Users\jsam2\Downloads\birthday_website_project\birthday_site\assets\Firefly (1).png" alt="Beautiful memory 1">
+          <img src="C:\Users\jsam2\Downloads\birthday_website_project\birthday_site\assets\Screenshot 2026-12-30 091828.png" alt="Beautiful memory 2">
+           <img src="C:\Users\jsam2\Downloads\birthday_website_project\birthday_site\assets\WhatsApp Image 2026-12-30 at 6.42.29 PM (3).jpeg" alt="Beautiful memory 3">
+
+          <!-- Duplicate images for infinite scrolling -->
+          <img src="C:\Users\jsam2\Downloads\birthday_website_project\birthday_site\assets\Screenshot 2025-09-02 133235.png" alt="Beautiful memory 1">
+          <img src="C:\Users\jsam2\Downloads\birthday_website_project\birthday_site\assets\WhatsApp Image 2026-12-30 at 6.42.26 PM.jpeg" alt="Beautiful memory 2">
+          <img src="C:\Users\jsam2\Downloads\birthday_website_project\birthday_site\assets\WhatsApp Image 2026-12-30 at 6.42.29 PM.jpeg" alt="Beautiful memory 2">
+
+        </div>
+
+      </div>
+
+      <div class="memory-footer">
+        Some moments deserve to stay forever ♡
+      </div>
+
+    </section>
+
+  </section>
+
+</main>
+
+
+<script src="script.js"></script>
+
+<!-- MUSIC AND SURPRISE -->
+<script>
+
+const beginButton = document.getElementById("begin");
+const music = document.getElementById("backgroundMusic");
+
+beginButton.addEventListener("click", async () => {
+
+    music.volume = 0.8;
+
+    try {
+        await music.play();
+        console.log("Birthday music started!");
+    } catch (error) {
+        console.error("Music playback error:", error);
+    }
+
+});
+
+</script>
+
+</body>
+</html>
